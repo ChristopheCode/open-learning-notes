@@ -22,7 +22,7 @@ Each new change made the next one a little harder.
 
 If the project was going to grow, its foundations had to be cleaner.
 
-The technical level needed for this work was not fully present in the team.
+Some of the technical skills needed for this work were new to us.
 
 That was the starting point.
 
