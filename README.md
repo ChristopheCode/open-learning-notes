@@ -86,4 +86,4 @@ The structure of this repository is evolving organically.
 
 ### 🧪 Experiments
 
-Coming later.
+- [A virtual art gallery](experiments/2025-virtual-art-gallery/README.md) – An online place to meet, look, and talk (2025)
