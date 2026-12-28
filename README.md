@@ -86,6 +86,7 @@ The structure of this repository is evolving organically.
 
 ### 🧪 Experiments
 
+- [Casual English on Android](experiments/2026-casual-english-on-android/README.md) – A first app, from the website to Google Play (2026)
 - [A virtual art gallery](experiments/2025-virtual-art-gallery/README.md) – An online place to meet, look, and talk (2025)
 - [The parallel programme](experiments/2023-the-parallel-programme/README.md) – From six messy pages to one clear card (2023)
 - [A cookbook to learn English](experiments/2023-a-cookbook-to-learn-english/README.md) – A printed book, from the first idea to the last step (2023)
