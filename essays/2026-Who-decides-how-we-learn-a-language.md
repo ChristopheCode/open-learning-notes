@@ -122,7 +122,7 @@ The human quality of these exchanges was high, but so was the organisational cos
 
 ### 9.3 What these experiences suggest
 
-These experiences are limited and cannot be generalised. They indicate that the most useful decisions were made close to the learner: by a teacher who asked for freedom, and around a goal that belonged to the learner. They also suggest that each format carries its own dependency: the class depends on available people, the gallery on its platform, the book on its readers, and the application on being useful enough to be opened again.
+These experiences are limited and cannot be generalised. They indicate that the most useful decisions were made close to the learner: by a teacher who asked for freedom, and around a goal that belonged to the learner. They also suggest that each format carries its own dependency: the class depends on available people, the gallery on its platform, the book on its readers, and the application on being useful enough.
 
 ## 10. Discussion
 
