@@ -78,5 +78,5 @@ The images are kept here.
 
 ## Read more
 
-- [The opening announcement on Instagram](https://www.instagram.com/p/DRolUWuCLrC/)
+- [The opening announcement on Instagram](announcement.md): the images, the text, and the numbers
 - [Art as a central learning space](../../notes/2025-art-as-a-central-learning-space.md): the note written when the gallery was open
