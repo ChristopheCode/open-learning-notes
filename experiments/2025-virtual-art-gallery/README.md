@@ -28,13 +28,13 @@ Visitors arrived in a central space, with one gallery on each side.
 
 ### On one side: landscapes
 
-[![A gallery wall with two framed landscapes: a fort in a green valley, and the Tower of Pisa in a world of ice](gallery-2/room.jpg)](gallery-2.md)
+<a href="gallery-2.md"><img src="gallery-2/room.jpg" alt="A gallery wall with two framed landscapes: a fort in a green valley, and the Tower of Pisa in a world of ice" width="532"></a>
 
 [Visit Gallery 2](gallery-2.md)
 
 ### On the other side: more portraits
 
-[![A gallery room facing the sea, with two framed portraits](gallery-3/room.jpg)](gallery-3.md)
+<a href="gallery-3.md"><img src="gallery-3/room.jpg" alt="A gallery room facing the sea, with two framed portraits" width="532"></a>
 
 [Visit Gallery 3](gallery-3.md)
 
@@ -47,7 +47,7 @@ Buying works from artists would have been better, but we did not have the budget
 
 We sent an invitation for an online vernissage on 15 November 2025, at 9 am.
 
-![The invitation in French: "Invitation, Vernissage, Galerie Virtuelle, 15 Novembre à 9h", with three views of the gallery](invitation.jpg)
+<img src="invitation.jpg" alt="The invitation in French: &quot;Invitation, Vernissage, Galerie Virtuelle, 15 Novembre à 9h&quot;, with three views of the gallery" width="532">
 
 It lasted one hour:
 
