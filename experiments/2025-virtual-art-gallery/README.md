@@ -60,6 +60,8 @@ It was a small group, and a good moment.
 
 Two weeks later, on 29 November, we announced on Instagram that the gallery was open to everyone.
 
+[See the announcement: images, text, and numbers](announcement.md)
+
 ## What happened next
 
 In July 2026, Spatial closed the part of its platform that hosted spaces like ours.
