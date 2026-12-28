@@ -6,6 +6,12 @@ Type: Experiment
 
 This page keeps the memory of a printed book, made from the first idea to the last step.
 
+<img src="cover.jpg" alt="The full cover of The Flavorful Kitchen, white and coral on blue: the back with a short text and a barcode, the spine, and the front with four kitchen icons, the words AI Recipes, and the subtitle A Culinary Journey Through 99 Delicious Recipes" width="700">
+
+*The Flavorful Kitchen: A Culinary Journey Through 99 Delicious Recipes*
+
+At that time, our school was called GoalC2.
+
 ## The idea
 
 Everybody eats, and every famous dish has a story.
@@ -36,6 +42,8 @@ The book also had a "cooking mindset":
 It was the beginning of generative AI.
 The recipes were written with AI. The mindset started with our idea, and AI helped to complete it.
 We made the cover ourselves.
+
+We did not hide the AI. The front cover says "AI Recipes", and the back says: "Recipes written by artificial intelligence software."
 
 Then we learned each step of publishing on Amazon, up to the printed copy.
 
