@@ -87,3 +87,4 @@ The structure of this repository is evolving organically.
 ### 🧪 Experiments
 
 - [A virtual art gallery](experiments/2025-virtual-art-gallery/README.md) – An online place to meet, look, and talk (2025)
+- [A cookbook to learn English](experiments/2023-a-cookbook-to-learn-english/README.md) – A printed book, from the first idea to the last step (2023)
