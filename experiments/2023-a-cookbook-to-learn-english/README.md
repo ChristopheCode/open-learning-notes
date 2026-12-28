@@ -1,0 +1,67 @@
+# A cookbook to learn English
+
+Date: 2023-06
+
+Type: Experiment
+
+This page keeps the memory of a printed book, made from the first idea to the last step.
+
+## The idea
+
+Everybody eats, and every famous dish has a story.
+We wanted a book of 99 recipes to learn English in the kitchen.
+
+## What was inside
+
+Each recipe had four parts:
+
+- **Ingredients**
+- **History**: where the dish comes from, and a little culture
+- **Instructions**
+- **Vocabulary**
+
+The book also had a "cooking mindset":
+
+- Embrace curiosity
+- Embrace mistakes
+- Embrace creativity
+- Embrace patience
+- Embrace mindfulness
+- Embrace connection
+
+*It is also good advice for learning a language.*
+
+## How we made it
+
+It was the beginning of generative AI.
+The recipes were written with AI. The mindset started with our idea, and AI helped to complete it.
+We made the cover ourselves.
+
+Then we learned each step of publishing on Amazon, up to the printed copy.
+
+## A real book
+
+Some copies, marked "Not for resale", went to students.
+
+One was a birthday present for a friend, in July.
+His wife, who speaks only English, enjoyed reading it and turning the pages that evening.
+They took it home with them.
+
+## What we did not do
+
+We did not test the recipes.
+Today, we would cook them first, and check the history of each dish.
+
+## Why we stopped
+
+The book was online for about 48 hours. No copies were sold.
+We removed it, because it was not close enough to our idea of a school.
+
+## What we keep
+
+- Two days online were enough to complete the circle.
+- AI can write 99 recipes quickly. It cannot taste them.
+- A book in the hands brings people together, even for one evening.
+- A project can end and still be a beginning.
+
+We still have one copy.
