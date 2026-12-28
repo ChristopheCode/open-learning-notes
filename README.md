@@ -66,36 +66,23 @@ They are shared openly for those who may find them useful.
 
 ---
 
-## 🧩 Structure (in progress)
+## 🧩 Structure
 
 The structure of this repository is evolving organically.
 
 ### 📘 Essays
 
-- [Who decides how we learn a language?](essays/2026-who-decides-how-we-learn-a-language.md) (December 2026)  
-  States, publishers, examinations, classes, and applications.
+- [Who decides how we learn a language?](essays/2026-who-decides-how-we-learn-a-language.md) – States, publishers, examinations, classes, and applications (2026)
 
 ### 📝 Notes
 
-**2026**
-
-- [Why make an app when AI can make one?](notes/2026-why-make-an-app-when-ai-can-make-one.md) (December)  
-  What a simple app can still offer.
-- [Asking for help, staying responsible](notes/2026-asking-for-help-staying-responsible.md) (December)  
-  Improving code with AI while keeping control.
-- [Putting an app online is not launching it](notes/2026-putting-an-app-online-is-not-launching-it.md) (December)  
-  Expectations, silence, and the decision to continue.
-- [The button too many](notes/2026-the-button-too-many.md) (April)  
-  What a small design change reveals about a project.
-
-**2025**
-
-- [Why I stopped 1-to-1 teaching](notes/2025-why-i-stopped-1to1-teaching.md) (December)  
-  The limits of a very small teaching structure.
-- [Art as a central learning space](notes/2025-art-as-a-central-learning-space.md) (December)  
-  A virtual gallery as a way into language.
-- [Why I reduced the communication channels](notes/2025-reduce-communication-channels.md) (March)  
-  Giving attention back to the project.
+- [Why make an app when AI can make one?](notes/2026-why-make-an-app-when-ai-can-make-one.md) – What a simple app can still offer (2026)
+- [Asking for help, staying responsible](notes/2026-asking-for-help-staying-responsible.md) – Improving code with AI while keeping control (2026)
+- [Putting an app online is not launching it](notes/2026-putting-an-app-online-is-not-launching-it.md) – Expectations, silence, and the decision to continue (2026)
+- [The button too many](notes/2026-the-button-too-many.md) – What a small design change reveals about a project (2026)
+- [Why I stopped 1-to-1 teaching](notes/2025-why-i-stopped-1to1-teaching.md) – The limits of a very small teaching structure (2025)
+- [Art as a central learning space](notes/2025-art-as-a-central-learning-space.md) – A virtual gallery as a way into language (2025)
+- [Why I reduced the communication channels](notes/2025-reduce-communication-channels.md) – Giving attention back to the project (2025)
 
 ### 🧪 Experiments
 
