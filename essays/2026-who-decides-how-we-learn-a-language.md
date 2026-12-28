@@ -198,7 +198,7 @@ Adamowski, J. (2014, February 4). *Can textbook nationalization curb "profiteeri
 
 Adamowski, J. (2016, March 23). *Polish publishers, politicians struggle with textbook policies.* Publishing Perspectives. https://publishingperspectives.com/2016/03/polish-publishers-politicians-textbook-policies/
 
-Alderson, J. C., & Wall, D. (1993). Does washback exist? *Applied Linguistics, 14*(2), 115–129.
+Alderson, J. C., & Wall, D. (1993). Does washback exist? *Applied Linguistics, 14*(2), 115–129. https://doi.org/10.1093/applin/14.2.115
 
 Babbel. (n.d.). *Babbel language experts.* Retrieved December 28, 2026, from https://www.babbel.com/babbel-language-experts
 
@@ -234,7 +234,7 @@ Inside Higher Ed. (2026, January 27). *ETS seeks to sell GRE, TOEFL.* https://ww
 
 International Publishers Association. (2019, June 4). *Educational publishing in Hungary – an interview with Dr Ildikó Török.* https://history.internationalpublishers.org/educational-publishing-in-hungary-an-interview-with-dr-ildiko-torok/
 
-Investing.com. (2026, December 28). *Market view* [Data set].
+Investing.com. (2026, December 28). *Market view* [Data set]. https://www.investing.com/
 
 The Korea Times. (2025, August 4). *National Assembly passes bill to switch AI-driven textbooks into 'education materials'.* https://www.koreatimes.co.kr/southkorea/society/20250804/national-assembly-passes-bill-to-switch-ai-driven-textbooks-into-education-materials
 
