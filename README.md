@@ -92,3 +92,4 @@ The structure of this repository is evolving organically.
 - [A cookbook to learn English](experiments/2023-a-cookbook-to-learn-english/README.md) – A printed book, from the first idea to the last step (2023)
 - [Holiday bootcamps](experiments/2022-holiday-bootcamps/README.md) – Short, regular lessons, with cards and badges (2022)
 - [The first lesson](experiments/2021-the-first-lesson/README.md) – Finding a teacher, and beginning a small school (2021)
+- [A sheet of paper and a pen](experiments/2017-a-sheet-of-paper-and-a-pen/README.md) – Three years with an idea, before the beginning (2017–2019)
