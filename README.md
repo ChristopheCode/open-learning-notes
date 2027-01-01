@@ -95,5 +95,6 @@ The structure of this repository is evolving organically.
 - [Holiday bootcamps](experiments/2022-holiday-bootcamps/README.md) – Short, regular lessons, with cards and badges (2022)
 - [The first lesson](experiments/2021-the-first-lesson/README.md) – Finding a teacher, and beginning a small school (2021)
 - [The first website](experiments/2021-the-first-website/README.md) – A design, a freelancer, and a site you can still visit (2021)
+- [The platform we never built](experiments/2021-the-platform-we-never-built/README.md) – A complete design you can still click on (2021)
 - [One hour a week](experiments/2020-one-hour-a-week/README.md) – Starting small, and finding a team (2020)
 - [A sheet of paper and a pen](experiments/2017-a-sheet-of-paper-and-a-pen/README.md) – Three years with an idea, before the beginning (2017–2019)
