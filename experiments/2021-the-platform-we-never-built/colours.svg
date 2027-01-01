@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 150" width="700" height="150" font-family="Arial, sans-serif" font-size="15" text-anchor="middle" fill="#002673">
+  <rect width="700" height="150" fill="#ffffff"/>
+  <circle cx="70" cy="60" r="42" fill="#002673"/><text x="70" y="130">navy</text>
+  <circle cx="210" cy="60" r="42" fill="#3662c1"/><text x="210" y="130">blue</text>
+  <circle cx="350" cy="60" r="42" fill="#dde8fd"/><text x="350" y="130">light blue</text>
+  <circle cx="490" cy="60" r="42" fill="#fcada7"/><text x="490" y="130">pink</text>
+  <circle cx="630" cy="60" r="42" fill="#ee6d6b"/><text x="630" y="130">coral</text>
+</svg>
