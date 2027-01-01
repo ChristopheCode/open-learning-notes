@@ -70,9 +70,9 @@ React is not a bad tool. It was too big for a small team like ours.
 
 ## Awake again
 
-The idea did not disappear. Today, synonyms and antonyms live again in our app.
+The game did not disappear. Today, it is online again, as a memory, and you can play it.
 
-And maybe, in the future, we will continue.
+It is not in our app. But maybe, in the future, we will continue.
 
 ## What we keep
 
