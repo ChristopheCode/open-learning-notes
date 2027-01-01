@@ -1,0 +1,453 @@
+:root {
+  --themeColor: #3662c1;
+}
+html {
+  overflow-x: hidden;
+}
+@font-face {
+  font-family: "Quicksand";
+  font-weight: 700;
+  src: url("../fonts/quicksand-latin-700-normal.woff2") format("woff2");
+}
+body {
+  font-size: 1em;
+  font-family: Arial;
+}
+
+/* Navbar */
+.topNavbar .navbar-brand img {
+  height: 80px;
+}
+.topNavbar .nav-link {
+  color: var(--themeColor);
+  font-size: 1.3em;
+  border: 2px solid var(--themeColor);
+  border-radius: 30px;
+  padding: 0.2em 1.4em !important;
+  margin-right: 0.8em;
+  transition: 200ms all ease-in-out;
+}
+.topNavbar .nav-item:hover .nav-link,
+.topNavbar .nav-item.active .nav-link {
+  background-color: var(--themeColor);
+  border-color: var(--themeColor);
+  color: white;
+}
+
+/* Hero Section */
+.heroSection {
+  padding: 5em 0;
+  background-image: url("../img/hero-bg.png");
+  background-size: 31% 70%;
+  background-position: 15% 13%;
+  background-repeat: no-repeat;
+}
+.heroSection .mainHeading {
+  color: #012875;
+  font-size: 2em;
+  font-weight: 600;
+  margin-bottom: 1em;
+}
+.mainText {
+  color: #012875;
+  line-height: 1.2;
+}
+.heroSection .colorBtn {
+  margin-top: 8em;
+}
+.colorBtn {
+  display: inline-block;
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+  background: linear-gradient(135deg, #3c62bd, #d46b76);
+  padding: 0.7em 2.8em;
+  border-radius: 30px;
+  transition: 200ms all ease-in-out;
+  box-shadow: 0 4px 5px black;
+  font-family: "Arial Rounded MT Bold", "Quicksand", Arial, sans-serif;
+}
+.colorBtn.oddColorBtn {
+  padding: 0.8em 2.1em;
+}
+.colorBtn:hover {
+  text-decoration: none;
+  color: white;
+  opacity: 0.7;
+  box-shadow: none;
+}
+
+/* Course Section */
+.courseSection {
+  padding: 3em 0 5em 0;
+  text-align: center;
+}
+.mainBtn {
+  background-color: var(--themeColor);
+  color: white;
+  font-weight: 600;
+  padding: 0.4em;
+  text-align: center;
+  border-radius: 30px;
+  width: 100%;
+  max-width: 380px;
+  margin-bottom: 2em;
+  border: 1px solid transparent;
+  transition: 200ms all ease-in-out;
+  display: inline-block;
+  font-size: 1.3em;
+}
+.mainBtn:hover {
+  background-color: transparent;
+  color: var(--themeColor);
+  border-color: var(--themeColor);
+  text-decoration: none;
+}
+.courseSection .courseCard .courseCardHeading {
+  color: var(--themeColor);
+  font-weight: 600;
+  font-size: 1.3em;
+  margin: 1.5em 0 1.2em 0;
+}
+.courseSection .courseCard .courseCardImg {
+  height: 130px;
+}
+
+/* Professeurs Section */
+.professeursSection {
+  padding: 4em 0;
+}
+.professeursSection .professeursCard {
+  text-align: center;
+}
+.professeursSection .professeursCard .ratingStars {
+  margin: 1.2em 0;
+  width: 100%;
+  max-width: 200px;
+}
+.professeursSection .professeursCard .mainText strong {
+  display: block;
+}
+
+/* Tarif Section */
+.tarifSection {
+  padding: 3em 0 5em 0;
+  text-align: center;
+  background-image: url("../img/tarif-bg.png");
+  background-position: 143% 24%;
+  background-size: 65%;
+  background-repeat: no-repeat;
+}
+.subHeading {
+  font-family: "Quicksand", sans-serif;
+  color: var(--themeColor);
+  font-weight: 700;
+  font-size: 3em;
+  position: relative;
+  z-index: 10;
+}
+.tarifSection .time {
+  position: relative;
+}
+.tarifSection .time img {
+  position: absolute;
+  left: 0;
+  top: -12px;
+  z-index: 1;
+}
+.tarifSection .time.time2 img {
+  top: -60px;
+}
+.tarifSection .mainText {
+  color: #012875;
+  font-size: 0.8em;
+}
+.tarifSection .colorBtn {
+  font-size: 1.7em;
+  border-radius: 40px;
+  margin-top: 6em;
+}
+
+/* Page Footer */
+.pageFooter {
+  padding: 5em 0;
+  background-image: url("../img/footer-bg.png");
+  background-repeat: no-repeat;
+  background-size: 95%;
+}
+.pageFooter .footerBrand img {
+  height: 80px;
+}
+.pageFooter .row {
+  align-items: center;
+}
+.pageFooter .footerBrand {
+  display: inline-block;
+  text-decoration: none;
+  transition: 200ms all ease-in-out;
+}
+.pageFooter .footerLink {
+  color: white;
+  display: inline-block;
+  text-decoration: none;
+  transition: 200ms all ease-in-out;
+}
+.pageFooter a:hover {
+  opacity: 0.7;
+}
+.pageFooter .socialLink {
+  display: inline-block;
+  text-decoration: none;
+  transition: 200ms all ease-in-out;
+}
+.pageFooter .socialLink img {
+  height: 50px;
+}
+
+/* Anglais Page */
+.heroSection.anglaisHeroSection {
+  background-image: url("../img/hero-bg2.png");
+}
+.tarifSection.angalisTrifSection {
+  background-image: url("../img/tarif-bg2.png");
+  background-position: 0% 24%;
+  padding: 6em 0;
+  padding: 13em 0;
+  background-size: 82%;
+}
+.tarifSection.angalisTrifSection .colorBtn.oddColorBtn {
+  margin-top: 0;
+}
+.courseSection.anglaisCourseSection {
+  background-image: url("../img/anglais-course-bg.png");
+  background-position: 77% 18%;
+  background-repeat: no-repeat;
+  background-size: 47%;
+  padding: 9em 0 6em 0;
+}
+
+/* Professeurs Page */
+.heroSection.professeursHeroSection {
+  background-image: url("../img/hero-bg3.png");
+}
+.professeursSection.oddprofesseursSection {
+  background-image: url("../img/professeurs-bg.png");
+  background-position: 95% 100%;
+  background-repeat: no-repeat;
+  background-size: 48%;
+  padding: 6em 0;
+}
+.videoSection .videoImg {
+  width: 100%;
+}
+.videoSection {
+  background-image: url("../img/professeurs-bg.png");
+  background-position: 0% 30%;
+  background-repeat: no-repeat;
+  background-size: 65%;
+  padding: 2em 0;
+}
+.tarifSection.professeursTrifSection {
+  position: relative;
+  background-image: unset;
+  padding: 3em 0 8em 0;
+}
+.tarifSection.professeursTrifSection .bgImg {
+  position: absolute;
+  left: -50px;
+  top: 52px;
+  z-index: -1;
+}
+.tarifSection.professeursTrifSection .colorBtn.oddColorBtn {
+  margin-top: 0;
+}
+
+/* Trif Page */
+.heroSection.trifHeroSection {
+  background-image: url("../img/hero-bg4.png");
+  background-position: 15% 30%;
+}
+.tarifSection.tarifOddSection {
+  background-image: unset;
+  padding: 7em 0 4em 0;
+}
+.tarifSection.tarifOddSection .colorBtn.oddColorBtn {
+  margin-top: 2.5em;
+}
+
+/* Question Section */
+.questionSection {
+  padding: 0em 0 5em 0;
+}
+.questionSection button.accordion {
+  background-color: #dde8fd;
+  color: #012875;
+  cursor: pointer;
+  padding: 1.1em 3em;
+  width: 100%;
+  border: none;
+  text-align: left;
+  outline: none;
+  font-size: 1.2em;
+  border-radius: 1.3em;
+  font-weight: 500;
+}
+.questionSection > .container .custom-collapse:last-child button.accordion {
+  border-bottom: none;
+}
+.questionSection .panel p {
+  padding: 1.5em 0;
+}
+.questionSection div.panel {
+  padding: 0 4em;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.2s ease-out;
+}
+.questionSection button.accordion:after {
+  content: "+";
+  color: #012875;
+  font-weight: 600;
+  font-size: 2.2em;
+  float: right;
+  line-height: 0.6;
+}
+.questionSection button.accordion.active:after {
+  content: "-";
+}
+.questionSection .custom-collapse {
+  margin-bottom: 4em;
+}
+
+/* Media Query */
+@media (max-width: 992px) {
+  .heroSection .mainHeading {
+    font-size: 1.8em;
+  }
+  .topNavbar .navbar-brand img {
+    height: 60px;
+  }
+  .topNavbar .nav-link {
+    text-align: center;
+    margin-bottom: 1em;
+    display: inline-block;
+    width: 100%;
+    max-width: 210px;
+  }
+  .heroSection {
+    background-size: 100%;
+    background-position: top;
+    padding: 3em 1em;
+  }
+  .courseSection {
+    padding: 3em 0;
+  }
+  .heroSection .colorBtn {
+    margin-top: 3em;
+  }
+  .professeursSection .professeursCard .ratingStars {
+    display: block;
+    margin: 2em auto;
+  }
+  .professeursSection {
+    text-align: center;
+  }
+  .tarifSection {
+    background-image: unset;
+  }
+  .tarifSection .time img {
+    left: 50%;
+    transform: translateX(-50%);
+    top: -30px;
+  }
+  .tarifSection .time.time2 img {
+    top: -85px;
+  }
+  .tarifSection .col-lg-4.odd {
+    margin: 9em 0 5em 0;
+  }
+  .tarifSection .mainBtn {
+    margin-bottom: 3.5em;
+  }
+  .tarifSection .colorBtn {
+    margin-top: 1em;
+    font-size: 1.4em;
+    padding: 0.7em 2em;
+  }
+  .pageFooter {
+    background-size: cover;
+    text-align: center;
+  }
+
+
+/*  .pageFooter .socialLink img {
+    filter: invert(180%) sepia(116%) saturate(7539%) hue-rotate(275deg)
+      brightness(340%) contrast(198%);
+    height: 40px;
+  } */
+  .heroSection.anglaisHeroSection {
+    background-size: 100%;
+    background-position: top;
+  }
+  .courseSection.anglaisCourseSection {
+    padding: 4em 0;
+    background-position: center;
+    background-size: 100% 15%;
+  }
+  .tarifSection.angalisTrifSection {
+    padding: 3em 0;
+    background-size: 100%;
+  }
+  .heroSection.professeursHeroSection {
+    background-size: 100%;
+    background-position: top;
+  }
+  .professeursSection.oddprofesseursSection {
+    background-size: 100%;
+    background-position: bottom;
+  }
+  .videoSection {
+    background-size: 100%;
+  }
+  .tarifSection.professeursTrifSection {
+    padding: 3em 0;
+  }
+  .tarifSection.professeursTrifSection .bgImg {
+    top: 85px;
+  }
+  .heroSection.trifHeroSection {
+    background-position: top;
+  }
+  .tarifSection.tarifOddSection {
+    padding: 3em 0;
+  }
+  .tarifSection.tarifOddSection .col-lg-6.odd {
+    margin-top: 8.5em !important;
+  }
+  .questionSection button.accordion {
+    padding: 1em;
+    font-size: 1em;
+  }
+  .questionSection button.accordion:after {
+    font-size: 1.3em;
+    line-height: 1.2;
+  }
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(54,98,193,1)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 8h24M4 16h24M4 24h24'/%3E%3C/svg%3E");
+}
+
+/* Archive version */
+.archive-banner {
+  background: #002673;
+  color: white;
+  text-align: center;
+  padding: 0.8em 1em;
+  font-size: 0.95em;
+  line-height: 1.5;
+}
+.archive-banner a {
+  color: white;
+  text-decoration: underline;
+}
