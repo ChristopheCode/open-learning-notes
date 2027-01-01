@@ -15,6 +15,27 @@ I was also taking online English lessons with teachers in the Philippines.
 
 I was a student in the evening, on a screen. I liked it.
 
+## A new tool? Let's go!
+
+The MicroMasters did not only teach me about supply chains. It gave me confidence.
+
+There was always something new to install and to understand:
+
+- **spreadsheets**, with Excel or LibreOffice, far beyond simple tables
+- **the solver**, to find the best solution to a problem
+- **simulation**, to see what could happen
+- **SQL**, with MySQL, to ask questions to a large set of data
+
+I remember looking through a book about SQL one day, and I was surprised: the course had taught me all of it.
+
+Little by little, it became a habit.
+Choose a tool. Download it. Follow the lessons. Look for information. Ask the teachers, the assistants, and the other students.
+
+By the end, writing lines of code was no longer something to fear.
+A new tool? Let's go!
+
+This is what the programme really gave me: a way to learn, and the proof that I could do it.
+
 ## What I found online
 
 During this time, I travelled to MIT, near Boston.
@@ -73,6 +94,7 @@ In 2020, I went to look for what was missing: business training, and a team.
 ## What we keep
 
 - An idea needs time to grow.
+- Learning how to learn lasts longer than any tool.
 - Being a student is a good way to imagine a school.
 - A small example that exists can be more useful than a big plan.
 - A draft is already a beginning.
@@ -82,6 +104,7 @@ In 2020, I went to look for what was missing: business training, and a team.
 ## Read more
 
 - [MIT's first MicroMasters learners earn credentials](https://news.mit.edu/2017/first-micromasters-learners-earn-credentials-0620): MIT News, June 2017
+- [Supply Chain Technology and Systems](https://learn.mit.edu/courses/course-v1:MITxT+CTL.SC4x): the MITx course about databases and SQL
 - [A truly global supply chain of knowledge](https://news.mit.edu/2017/truly-global-supply-chain-of-knowledge-micromasters-online-education-1006): MIT News, October 2017, about the MITx team that reached the final, and won it
 - [Spouses & Partners program celebrates 40th anniversary](https://news.mit.edu/2012/spouses-partners-program-celebrates-40th-anniversary): MIT News, 2012
 - [MIT Spouses & Partners Connect](https://spouses.mit.edu/about): the website of the programme
