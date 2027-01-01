@@ -1,4 +1,4 @@
-# Twelve people on a Saturday morning
+# Twelve people, one team
 
 Date: 2024
 
@@ -29,9 +29,10 @@ I was the only one who saw everything.
 
 ## The change: the same moment
 
-Then we had a simple idea: do everything at the same time, on Saturday morning.
+Then we had a simple idea: do almost everything at the same time, on Saturday morning.
 
-We were not all in the same room. But we were all there at the same moment.
+We were not all in the same room, and one student had her lesson on Thursday.
+But most of us were there at the same moment.
 
 - On one side, the lessons: a teacher and a student, for 25 minutes.
 - On the other side, the team: teaching, design, code, and me.
@@ -45,18 +46,18 @@ It was no longer a list of meetings. It was a real team.
 
 Our old planning still exists. For 2024, it shows:
 
-- lessons on 48 Saturdays
+- lessons in 48 weeks of the year
 - about 140 lessons
 
 It is not a big school. It is a small group that came back, week after week.
 
 ## The day I counted
 
-One Saturday, I looked at the planning and I counted.
+One day, I looked at the planning and I counted.
 
 Five students. Three teachers. Four people in the team.
 
-Twelve people, at the same time.
+Twelve people, in the same project.
 
 From one idea and a sheet of paper, there were now twelve people: some were learning, some were teaching, some were creating.
 I thought: "Wow."
