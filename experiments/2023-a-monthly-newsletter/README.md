@@ -1,4 +1,4 @@
-# One email a month
+# A monthly newsletter
 
 Date: 2023–2024
 
