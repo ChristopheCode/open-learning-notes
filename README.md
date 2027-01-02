@@ -90,6 +90,7 @@ The structure of this repository is evolving organically.
 - [A virtual art gallery](experiments/2025-virtual-art-gallery/README.md) – An online place to meet, look, and talk (2025)
 - [Synonyms and antonyms](experiments/2024-synonyms-and-antonyms/README.md) – A word game you can still play (2024)
 - [Twelve people, one team](experiments/2024-twelve-people-one-team/README.md) – Lessons on one side, the team on the other (2024)
+- [One email a month](experiments/2023-one-email-a-month/README.md) – A newsletter, a thousand addresses, and a question (2023–2024)
 - [The parallel programme](experiments/2023-the-parallel-programme/README.md) – From six messy pages to one clear card (2023)
 - [A cookbook to learn English](experiments/2023-a-cookbook-to-learn-english/README.md) – A printed book, from the first idea to the last step (2023)
 - [Qualiopi: we did not do it alone](experiments/2023-qualiopi-we-did-not-do-it-alone/README.md) – A small school, a French certification, and a partner (2023)
