@@ -100,3 +100,9 @@ The structure of this repository is evolving organically.
 - [The platform we never built](experiments/2021-the-platform-we-never-built/README.md) – A complete design you can still click on (2021)
 - [One hour a week](experiments/2020-one-hour-a-week/README.md) – Starting small, and finding a team (2020)
 - [A sheet of paper and a pen](experiments/2017-a-sheet-of-paper-and-a-pen/README.md) – Three years with an idea, before the beginning (2017–2019)
+
+## License
+
+Our own code and text are under the [MIT License](LICENSE).
+
+Images, icons, and logos are **not** covered by this license. Some come from Flaticon and Freepik, used with a paid subscription, and cannot be reused under the MIT License. See [NOTICE.md](NOTICE.md).
