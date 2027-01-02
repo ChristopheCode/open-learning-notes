@@ -58,11 +58,13 @@ It is simpler. It is a presence, not a race.
 
 Another idea was already on its way: GitHub.
 
-We discovered it in 2023, thanks to the person in our team who was in charge of digital learning.
+We discovered it in 2023, thanks to the person in our team who was in charge of digital learning, and we opened an account.
 It is a kind of social network too, but for open projects.
 
-It took us some time. At the beginning of 2025, we created the account and moved our content there.
-The moment was right, because we had been well prepared.
+The idea was there, but the change was not easy to make.
+For two years, we read the code of other people, and we asked ourselves: should we go?
+
+In 2025, we went. We moved our content to GitHub.
 
 There, people do not ask how many followers you have. They can read your work, suggest a change, and build something with you.
 
