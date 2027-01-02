@@ -44,16 +44,15 @@ After the animals came the expressions, with the French next to the English.
 
 *In English, it is "a piece of cake". In French, it is "with your fingers in your nose".*
 
-## The big year
+## The rhythm
 
-We began in 2021, with about twenty cards.
+- **2021**: the beginning, with the first cards
+- **2022**: the big year, with about one card a week
+- **2023**: the change
 
-The big year was 2022: around 45 cards, almost one a week.
-In 2023, there were about fifteen.
+We do not have the exact number. Sometimes, we made a new card on top of an old one, so they are not all in our files.
 
 In 2023, this style came to an end. Another way of making pictures had arrived, with AI. But that is another story.
-
-*These numbers come from our design file. They count the cards we made, and they are approximate.*
 
 ## Questions that stayed open
 
