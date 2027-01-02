@@ -150,7 +150,7 @@ But the situation had changed:
 
 - people use the website
 - an app was about to go online
-- posts about the project have been seen millions of times
+- posts and ads about the project have been seen millions of times ([the numbers](https://github.com/ChristopheCode/casualenglish/issues/15))
 
 Open source describes how the code is shared.
 It does not remove the duty of care towards the people who use it.
