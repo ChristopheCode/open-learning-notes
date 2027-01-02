@@ -1,6 +1,6 @@
 # Choosing the learning material
 
-Date: 2021
+Date: around 2021–2022
 
 Type: Experiment
 
@@ -42,7 +42,7 @@ It was a real satisfaction. Someone had taken our small school seriously.
 
 ## With the students
 
-From 2021, our students could learn with strong material, made by people who know how to teach.
+In the first years of the school, our students could learn with strong material, made by people who know how to teach.
 
 The teacher and the student saw the same page, even with thousands of kilometres between them.
 
@@ -52,7 +52,9 @@ That was our goal from the beginning: to offer something good, and something tha
 
 ## A pause
 
-We used it for about a year. Then we paused it.
+We used it for a time, and I think it also helped us during some of the [holiday bootcamps](../2022-holiday-bootcamps/README.md). Then we paused it.
+
+I do not remember the exact dates.
 
 Little by little, we saw that our teachers needed something else: the freedom to adapt the lesson to each student.
 
