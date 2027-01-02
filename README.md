@@ -94,6 +94,7 @@ The structure of this repository is evolving organically.
 - [Five social networks](experiments/2021-five-social-networks/README.md) – Into the arena, and back to one (2021–2024)
 - [The parallel programme](experiments/2023-the-parallel-programme/README.md) – From six messy pages to one clear card (2023)
 - [A cookbook to learn English](experiments/2023-a-cookbook-to-learn-english/README.md) – A printed book, from the first idea to the last step (2023)
+- [When the pictures changed](experiments/2023-when-the-pictures-changed/README.md) – Our first pictures made with AI (2023)
 - [Qualiopi: we did not do it alone](experiments/2023-qualiopi-we-did-not-do-it-alone/README.md) – A small school, a French certification, and a partner (2023)
 - [Holiday bootcamps](experiments/2022-holiday-bootcamps/README.md) – Short, regular lessons, with cards and badges (2022)
 - [Choosing the learning material](experiments/2022-choosing-the-learning-material/README.md) – A small school, and a letter to a large institution (around 2022)
