@@ -22,12 +22,24 @@ We discovered a new job: writing a subject, preparing a page, choosing a day, an
 
 We also learned to be careful. If you write too often, people leave, and the list is burnt.
 
+## A list under control
+
+As a mailing list, it was a success.
+
+- The open rate was good.
+- We removed the accounts that were not active.
+- The list stayed clean, active, and under control.
+
+There were real people behind the addresses, and we shared real content with them.
+
 ## What was difficult
 
 First, the content. Every month, we had to find something worth saying.
 
-Then, the numbers. The open rate was called "good".
-But behind a good rate, there was only a small part of the list. And behind an open email, there was not always a reader.
+Then, the silence. An email has no likes and no comments.
+We could see that it was opened, but we could not see a smile, a question, or a doubt.
+
+It was too virtual. It was a one-way ticket.
 
 ## One week to try everything
 
@@ -43,7 +55,7 @@ A list of addresses is not only a list.
 
 Behind each address, there is a person. We had to protect the data, respect each choice, and remove the people who wanted to leave.
 
-It was a lot of responsibility, and there was no real contact in return.
+We did this work seriously. It was a lot of responsibility, and there was no real contact in return.
 
 Little by little, we had the feeling that we were sending emails just to send emails.
 
@@ -55,13 +67,13 @@ The list was deleted.
 
 ## Was it worth it?
 
-To learn, yes. We understood how these tools work, and what the numbers do not say.
+To learn, yes. To manage a list well, yes too.
 
 To meet people, no. Not for us.
 
 ## What we keep
 
-- A number is not a person.
+- A list can be well managed, and still be silent.
 - Keep only the data you really need.
 - When there is nothing to say, it is better not to write.
 - For us, one real conversation was worth more than a thousand addresses.
