@@ -84,6 +84,23 @@ Perhaps this was the missing tool. I cannot be sure.
 
 But when I look at these screens now, I see that we had already understood the problem, before we had it.
 
+## The designer's side
+
+*This part is written by the designer.*
+
+We started from zero, with one idea: a website to organise online lessons, one to one.
+
+Before the screens, we built the base together: the visual style, the logo, and the map of the site.
+
+We also looked at the people who would use it. What are the teachers like? What are the students like? Their profiles helped us to understand what each of them needed.
+
+Then we drew the pages in two steps:
+
+1. **The public pages**, to present the school.
+2. **The everyday pages**, with a dashboard for the teacher and another for the student, to help them to organise their lessons.
+
+It was a long work of drawing, and I was next to Christophe all the way.
+
 ## What we keep
 
 - Draw before you build. A drawing is easy to change.
@@ -108,3 +125,4 @@ It still exists. And perhaps, one day...
 - [One hour a week](../2020-one-hour-a-week/README.md): how the team began
 - [The first website](../2021-the-first-website/README.md): the part that we built
 - [Twelve people, one team](../2024-twelve-people-one-team/README.md): the school, managed by hand
+
