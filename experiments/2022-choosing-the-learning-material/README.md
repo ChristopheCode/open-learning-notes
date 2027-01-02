@@ -1,6 +1,6 @@
 # Choosing the learning material
 
-Date: around 2021–2022
+Date: around 2022
 
 Type: Experiment
 
