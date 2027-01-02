@@ -63,7 +63,7 @@ It is not much. But it comes back every week.
 
 ## The first member of the team
 
-In the autumn of 2020, a designer with a passion for education joined me.
+In the autumn of 2020, Elena, a designer with a passion for education joined me.
 
 We began to talk, and to draw.
 From that day, the project was no longer "I". It was "we".
