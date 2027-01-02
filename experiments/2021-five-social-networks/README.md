@@ -75,10 +75,7 @@ Less hype, more code.
 ## What we keep
 
 - Try it yourself. You learn more in the arena than outside.
-- Five places need five times more attention.
 - Before posting, ask why.
-- One simple presence is enough for a small project.
-- Choose a place where people can build with you.
 
 ## Read more
 

@@ -35,7 +35,10 @@ It has three moments, and a place to write the important numbers.
 
 ## What we keep
 
-- A good idea also needs a good form.
 - One clear card is better than six full pages.
-- A prototype is there to show us what is missing.
 - It is never too late to improve an old idea.
+
+## Read more
+
+- [Holiday bootcamps](../2022-holiday-bootcamps/README.md): the cards that gave us the form
+- [The first cards](../2021-the-first-cards/README.md): where our cards began

@@ -4,7 +4,7 @@ Date: 2022
 
 Type: Experiment
 
-This page keeps the memory of short, regular English courses during the summer holidays.
+This page keeps the memory of short, regular English courses during the school holidays.
 
 At that time, our school was called GoalC2.
 
@@ -12,6 +12,10 @@ At that time, our school was called GoalC2.
 
 The idea came from a teacher who joined us in the summer of 2021.
 In 2022, she suggested bootcamps during the holidays: a short period, with one lesson almost every day.
+
+## Four times in 2022
+
+They followed the school holidays: one in February, one in April, several weeks in the summer, and one in December, just before Christmas.
 
 ## How it worked
 
@@ -50,8 +54,6 @@ At the end, the teacher gave a final test. The result decided the special award:
 ## What we keep
 
 - A little often can be better than a lot once a week.
-- A day of rest is part of the plan.
-- A simple card can make a course feel real.
 - A badge is small, but it says: "You did it."
 - Good ideas often come from the teacher. Give them the freedom to try.
 

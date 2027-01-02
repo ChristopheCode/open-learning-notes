@@ -105,7 +105,6 @@ It was a long work of drawing, and I was next to Christophe all the way.
 
 - Draw before you build. A drawing is easy to change.
 - Doing things by hand is a good way to start. It is harder to continue.
-- The part that nobody sees is often the biggest part.
 - An idea that was well thought out does not get old.
 
 ## Visit the prototype
@@ -125,4 +124,3 @@ It still exists. And perhaps, one day...
 - [One hour a week](../2020-one-hour-a-week/README.md): how the team began
 - [The first website](../2021-the-first-website/README.md): the part that we built
 - [Twelve people, one team](../2024-twelve-people-one-team/README.md): the school, managed by hand
-

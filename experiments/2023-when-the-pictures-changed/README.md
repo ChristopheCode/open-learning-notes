@@ -74,10 +74,8 @@ Two years later, the pictures left the social networks. They went on the walls o
 ## What we keep
 
 - The prompt matters. To ask for a picture, you need precise words.
-- Writing a prompt is a good language exercise.
 - A beautiful picture is not always a good lesson.
 - Say when a picture is made with AI.
-- A new tool does not only change the result. It changes the work.
 
 ## Read more
 

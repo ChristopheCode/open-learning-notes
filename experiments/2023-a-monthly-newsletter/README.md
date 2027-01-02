@@ -74,10 +74,7 @@ To meet people, no. Not for us.
 ## What we keep
 
 - A list can be well managed, and still be silent.
-- Keep only the data you really need.
-- When there is nothing to say, it is better not to write.
 - For us, one real conversation was worth more than a thousand addresses.
-- Stopping, and deleting, is also a way to take care.
 
 ## Read more
 

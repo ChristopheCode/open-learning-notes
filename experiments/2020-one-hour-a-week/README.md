@@ -63,17 +63,14 @@ It is not much. But it comes back every week.
 
 ## The first member of the team
 
-In the autumn of 2020, Elena, a designer with a passion for education joined me.
+In the autumn of 2020, Elena, a designer with a passion for education, joined me.
 
 We began to talk, and to draw.
 From that day, the project was no longer "I". It was "we".
 
 ## What we keep
 
-- A doubt becomes smaller when you say it out loud.
 - Start small, but start.
-- Knowing your weaknesses tells you who to look for.
-- Imagining without limits is also a way to work.
 - One hour every week is stronger than one big day.
 - A project really begins when someone else believes in it.
 

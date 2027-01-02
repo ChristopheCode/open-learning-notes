@@ -95,11 +95,7 @@ In 2020, I went to look for what was missing: business training, and a team.
 
 - An idea needs time to grow.
 - Learning how to learn lasts longer than any tool.
-- Being a student is a good way to imagine a school.
-- A small example that exists can be more useful than a big plan.
-- A draft is already a beginning.
 - Talking about an idea helps it leave the paper.
-- Knowing how to run a company in a game is not the same as beginning a real one.
 
 ## Read more
 
