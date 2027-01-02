@@ -97,6 +97,7 @@ The structure of this repository is evolving organically.
 - [Qualiopi: we did not do it alone](experiments/2023-qualiopi-we-did-not-do-it-alone/README.md) – A small school, a French certification, and a partner (2023)
 - [Holiday bootcamps](experiments/2022-holiday-bootcamps/README.md) – Short, regular lessons, with cards and badges (2022)
 - [Choosing the learning material](experiments/2022-choosing-the-learning-material/README.md) – A small school, and a letter to a large institution (around 2022)
+- [The first cards](experiments/2021-the-first-cards/README.md) – Six pictures, six words, and two shapes (2021)
 - [The first lesson](experiments/2021-the-first-lesson/README.md) – Finding a teacher, and beginning a small school (2021)
 - [The first website](experiments/2021-the-first-website/README.md) – A design, a freelancer, and a site you can still visit (2021)
 - [The platform we never built](experiments/2021-the-platform-we-never-built/README.md) – A complete design you can still click on (2021)
