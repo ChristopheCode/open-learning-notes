@@ -78,7 +78,6 @@ It is not in our app. But maybe, in the future, we will continue.
 
 - Listen to teachers. They know what students need.
 - Choose a tool that you can open and understand.
-- Sharing is not enough. You also have to ask people what they think.
 - A project that sleeps is not a project that is lost.
 
 ## Play the game

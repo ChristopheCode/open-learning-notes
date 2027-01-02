@@ -62,8 +62,6 @@ A part of the problem was not our knowledge. It was the tool.
 ## What we keep
 
 - When something is difficult, it is not always your fault. Look at the tool too.
-- Changing is sometimes faster than trying harder.
-- Learning the basics helps you to work with an expert.
 - A first website does not have to be perfect. It has to exist.
 
 ## Visit the website

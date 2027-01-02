@@ -65,8 +65,6 @@ In 2023, this style came to an end. Another way of making pictures had arrived, 
 ## What we keep
 
 - One subject and six words are enough.
-- Making something by hand is a good way to learn, for the person who makes it too.
-- Think about the next life of a card before you make fifty of them.
 - A picture attracts. An activity teaches.
 
 ## Read more

@@ -11,7 +11,7 @@ They are not tutorials and not a business case.
 ## Background
 
 For several years, I ran a very small one-to-one teaching structure.
-It was non-commercial, open in spirit, and never formally declared as a sales activity.
+It was small, and open in spirit.
 
 This structure emerged in late 2020, with short 25-minute online sessions
 and a small international teaching network.

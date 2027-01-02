@@ -52,7 +52,6 @@ It is a small number, and it is a real one.
 
 - A date helps to finish.
 - Twelve testers can see what the makers no longer see.
-- One shared list keeps everything the same.
 - Publishing is a step, not the end.
 
 The app is still online, and we continue.

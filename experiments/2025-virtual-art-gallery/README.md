@@ -71,7 +71,6 @@ The images are kept here.
 
 ## What we keep
 
-- A place can bring people together, even without a building.
 - An image is a simple way to begin a conversation.
 - Ten people are enough for a real moment.
 - A place built on someone else's platform can disappear. It is important to keep a copy.

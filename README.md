@@ -61,6 +61,14 @@ Read slowly.
 Follow what resonates.  
 Ignore the rest.
 
+If you prefer to follow a story, here are five pages, in order:
+
+1. [A sheet of paper and a pen](experiments/2017-a-sheet-of-paper-and-a-pen/README.md): the idea
+2. [One hour a week](experiments/2020-one-hour-a-week/README.md): the first member of the team
+3. [The platform we never built](experiments/2021-the-platform-we-never-built/README.md): the dream, and a prototype you can click on
+4. [Twelve people, one team](experiments/2024-twelve-people-one-team/README.md): the school at its largest
+5. [Casual English on Android](experiments/2026-casual-english-on-android/README.md): what we build today
+
 These notes are written primarily as documentation.
 They are shared openly for those who may find them useful.
 

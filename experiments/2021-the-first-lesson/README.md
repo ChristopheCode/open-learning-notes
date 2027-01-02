@@ -48,10 +48,8 @@ At the end of the year, other students joined us.
 
 ## What we keep
 
-- Before the first lesson, there are many conversations.
 - The first teacher gives a school its spirit.
 - Distance is not a problem when there is trust.
-- A project moves forward step by step, as a team.
 
 It was the beginning of the adventure.
 

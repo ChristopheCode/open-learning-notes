@@ -67,8 +67,6 @@ And I imagined all of us in the same room. What a team it would be.
 ## What we keep
 
 - Meeting at the same time can turn separate people into a team.
-- A small project can feel very big from the inside.
-- Coming back every week is what makes a school.
 - Sometimes, stop and count the people around you.
 
 ## Read more

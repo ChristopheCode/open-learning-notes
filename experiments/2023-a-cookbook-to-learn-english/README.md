@@ -67,9 +67,13 @@ We removed it, because it was not close enough to our idea of a school.
 
 ## What we keep
 
-- Two days online were enough to complete the circle.
 - AI can write 99 recipes quickly. It cannot taste them.
 - A book in the hands brings people together, even for one evening.
 - A project can end and still be a beginning.
 
 We still have one copy.
+
+## Read more
+
+- [When the pictures changed](../2023-when-the-pictures-changed/README.md): another experiment with AI, in the same year
+- [Holiday bootcamps](../2022-holiday-bootcamps/README.md): what we did with the students the year before

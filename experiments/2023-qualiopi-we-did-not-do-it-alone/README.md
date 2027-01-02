@@ -59,8 +59,6 @@ We were happy not to be alone.
 ## What we keep
 
 - Quality begins before the certificate: with reading, and with questions.
-- A small school does not have to do everything itself.
-- Presenting a project clearly opens doors.
 - It is good to have someone to ask.
 
 ## Read more

@@ -64,11 +64,8 @@ And we did not abandon it. We still have access to the platform today. It is pau
 
 ## What we keep
 
-- Choose the material before the tools.
-- Good material gives confidence to the teacher and to the student.
 - A small school can write to a large institution. The worst answer is no.
 - Good material helps to begin. Then the teacher must be free to adapt.
-- A choice can be right for a time, and then change.
 
 ## Read more
 
