@@ -13,7 +13,7 @@ They are not tutorials and not a business case.
 For several years, I ran a very small one-to-one teaching structure.
 It was small, and open in spirit.
 
-This structure emerged in late 2020, with short 25-minute online sessions
+The team began in late 2020, and the lessons in August 2021, with short 25-minute online sessions
 and a small international teaching network.
 
 The organisation remained deliberately minimal:

@@ -102,7 +102,7 @@ The author's project has explored several of these roles on a very small scale.
 
 ### 9.1 Following a learner over time
 
-From late 2020, a small network offered individual online lessons of 25 minutes, with no more than three teachers and about five learners. The most valuable part of this work was not the individual lesson. It was the support given to learners over several years.
+The team was formed in late 2020. From August 2021, a small network offered individual online lessons of 25 minutes, with no more than three teachers and about five learners. The most valuable part of this work was not the individual lesson. It was the support given to learners over several years.
 
 Two requests shaped the project. The first came from the teachers, who asked the organisation to "give freedom to teacher". They wanted no imposed programme and no imposed material. They wanted to choose the content and the method according to the person in front of them.
 
